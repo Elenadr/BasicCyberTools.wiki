@@ -3,7 +3,7 @@ Google Dorks o Dorking, también conocido como Google Hacking es una técnica qu
 
 Ejemplo de búsqueda --> filetype:pdf "hacking"
 
-![image](https://github.com/Elenadr/BasicCyberTools/assets/43640427/d456e3fc-6620-40e0-a9bb-d845e121e19e)
+![image](https://github.com/Elenadr/BasicCyberTools/blob/main/resources/filetype_search.PNG)
 
 
 
