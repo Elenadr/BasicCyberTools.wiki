@@ -11,6 +11,7 @@ Por extensión:
 * busqueda" **ext**:xls
 
 "index of" + "etc/config"
+site:*.ginseg.com -www // excluir www
 
 Utilizamos * para cualquier palabra
 "Liga de * femenino"
